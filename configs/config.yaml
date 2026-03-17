@@ -1,0 +1,67 @@
+# Agricultural Monitoring System Configuration
+
+# Device Configuration
+device:
+  type: "raspberry_pi"  # raspberry_pi, jetson_nano, mobile_cpu, desktop_cpu
+  cpu_cores: 4
+  ram_gb: 4
+  power_w: 2.5
+  inference_multiplier: 1.0
+
+# Model Configuration
+model:
+  input_dim: 4
+  hidden_dims: [32, 16]
+  dropout_rate: 0.1
+  learning_rate: 0.001
+  batch_size: 32
+  epochs: 50
+
+# Compression Settings
+compression:
+  quantization:
+    enabled: true
+    method: "dynamic"  # dynamic, static
+    dtype: "int8"
+  pruning:
+    enabled: true
+    sparsity: 0.2
+    method: "magnitude"
+  export_formats: ["onnx", "tflite"]
+
+# IoT Configuration
+iot:
+  mqtt:
+    broker: "localhost"
+    port: 1883
+    username: null
+    password: null
+    qos: 1
+    keepalive: 60
+  
+  sensors:
+    update_interval: 30  # seconds
+    device_id: "sensor_001"
+    location: "field_north"
+    max_readings: 100
+
+# Data Configuration
+data:
+  n_samples: 1000
+  test_size: 0.2
+  random_seed: 42
+  normalize: true
+
+# Evaluation Configuration
+evaluation:
+  num_runs: 100
+  warmup_runs: 10
+  device: "cpu"  # cpu, cuda
+  output_dir: "assets"
+
+# Demo Configuration
+demo:
+  update_interval: 5  # seconds
+  enable_predictions: true
+  max_data_points: 100
+  auto_refresh: false

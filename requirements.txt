@@ -1,0 +1,51 @@
+# Core ML and Data Science
+numpy>=1.21.0
+pandas>=1.3.0
+scikit-learn>=1.0.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Deep Learning Frameworks
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+tensorflow>=2.10.0
+tflite-runtime>=2.10.0
+
+# Model Compression and Optimization
+torch-pruning>=1.3.0
+onnx>=1.12.0
+onnxruntime>=1.12.0
+openvino>=2022.3.0
+
+# IoT and Communication
+paho-mqtt>=1.6.0
+asyncio-mqtt>=0.11.0
+websockets>=10.0
+
+# Visualization and Demo
+streamlit>=1.25.0
+plotly>=5.15.0
+gradio>=3.40.0
+
+# Utilities
+tqdm>=4.64.0
+pyyaml>=6.0
+omegaconf>=2.2.0
+psutil>=5.9.0
+joblib>=1.2.0
+
+# Development and Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=22.0.0
+ruff>=0.1.0
+pre-commit>=2.20.0
+
+# Optional: Advanced Features
+# mlflow>=2.0.0  # MLOps
+# wandb>=0.15.0   # Experiment tracking
+# kafka-python>=2.0.0  # Advanced messaging
+# opcua>=0.98.0  # Industrial protocols
+# coremltools>=6.0.0  # Apple deployment
+# tensorrt>=8.5.0  # NVIDIA optimization
